@@ -6,7 +6,7 @@
 
 - [ ] multimodule 세팅
     - [ ] domain:domain
-    - [ ] api:core
+    - [ ] api:core-api
 - [ ] dependency 세팅
     - [ ] swagger 
     - [ ] kotest
