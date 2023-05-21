@@ -12,11 +12,13 @@
 ### details
 
 - [ ] 상품권종 - voucherProduct
-    - [ ] domain 로직 구현 
+    - [x] domain 구현 
         - [x] 단건 조회
         - [x] 상품권 3종 mocking
+    - [x] api 구현 
+        - [x] 단건 조회
 - [ ] 상품권 - voucher
-    - [ ] domain 로직 구현
+    - [ ] domain 구현
         - [ ] 발행 
         - [ ] 단건 조회
         - [ ] 발행 취소
