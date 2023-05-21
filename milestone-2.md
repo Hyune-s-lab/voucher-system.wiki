@@ -13,12 +13,13 @@
 
 - [ ] 상품권종 - voucherProduct
     - [x] domain 구현 
-        - [x] 단건 조회
         - [x] 상품권 3종 mocking
+        - [x] 단건 조회 기능 구현
     - [x] api 구현 
-        - [x] 단건 조회
+        - [x] 단건 조회 기능 구현
     - [ ] db 구현
-        - [ ] store:db-core module
+        - [x] store:db-core module 추가
+        - [ ] 단건 조회 기능 구현
 - [ ] 상품권 - voucher
     - [ ] domain 구현
         - [ ] 발행 
