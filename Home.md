@@ -1,1 +1,2 @@
-Welcome to the voucher-system wiki!
+## 작업 일지
+- [milestone1 - 프로젝트 세팅](https://github.com/Hyune-s-lab/voucher-system/wiki/milestone-1)
