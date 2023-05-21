@@ -11,10 +11,10 @@
 
 ### details
 
-- [ ] 상품권종 구현
+- [ ] 상품권종 - voucherProduct
     - [ ] domain 로직 구현 
         - [ ] 상품권 3종 mocking
-- [ ] 상품권 구현
+- [ ] 상품권 - voucher
     - [ ] domain 로직 구현
         - [ ] 발행 
         - [ ] 단건 조회
