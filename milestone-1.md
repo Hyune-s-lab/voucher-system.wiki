@@ -1,8 +1,8 @@
-## 목표
+## goal
 
 - 프로젝트 세팅
 
-### 세부 목표
+### details
 
 - [x] multimodule 세팅
     - [x] domain:core-domain
