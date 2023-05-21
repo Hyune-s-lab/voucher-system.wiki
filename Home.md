@@ -1,1 +1,1 @@
-- [milestone1 - 프로젝트 세팅](https://github.com/Hyune-s-lab/voucher-system/wiki/milestone-1)
+우측 sidebar 에 milestone 별로 내용을 요약했습니다.
