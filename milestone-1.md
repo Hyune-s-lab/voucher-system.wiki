@@ -4,10 +4,9 @@
 
 ### 세부 목표
 
-- [ ] multimodule 세팅
-    - [ ] domain:domain
-    - [ ] api:core-api
-- [ ] dependency 세팅
-    - [ ] swagger 
-    - [ ] kotest
+- [x] multimodule 세팅
+    - [x] domain:core-domain
+    - [x] api:core-api
+- [x] dependency 세팅
+    - [x] swagger, kotest, fixture-monkey, gson
 
