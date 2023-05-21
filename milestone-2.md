@@ -17,6 +17,8 @@
         - [x] 상품권 3종 mocking
     - [x] api 구현 
         - [x] 단건 조회
+    - [ ] db 구현
+        - [ ] store:db-core module
 - [ ] 상품권 - voucher
     - [ ] domain 구현
         - [ ] 발행 
