@@ -22,7 +22,7 @@
 
 - [x] store:core-db module 추가
 - [x] api:admin-api module 추가
-- [ ] 계약 - contract
+- [x] 계약 - contract
     - [x] 단건 조회
         - [x] domain 구현 
         - [x] 계약 2종 mocking
