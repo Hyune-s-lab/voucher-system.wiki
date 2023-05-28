@@ -17,4 +17,4 @@
 - [ ] 사용가능 - USABLE
 - [ ] 사용불가 - UNUSABLE
 - [ ] 사용완료 - USED
-- [ ] 만료됨 - EXPIRED
+- [ ] 만료 - EXPIRED
