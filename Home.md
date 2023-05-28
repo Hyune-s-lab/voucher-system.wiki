@@ -1,1 +1,1 @@
-우측 sidebar 에 milestone 별로 내용을 요약했습니다.
+ 
