@@ -2,7 +2,7 @@
 
 - 프로젝트 세팅
 
-### details
+## details
 
 - [x] multimodule 세팅
     - [x] domain:core-domain
