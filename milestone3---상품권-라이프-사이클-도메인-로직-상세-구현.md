@@ -13,8 +13,8 @@
 
 ## details
 
-- [ ] 발행 - CREATED
-- [ ] 사용가능 - ENABLED
-- [ ] 사용불가 - DISABLED
+- [ ] 발행 - ISSUED
+- [ ] 사용가능 - USABLE
+- [ ] 사용불가 - UNUSABLE
 - [ ] 사용됨 - USED
 - [ ] 만료됨 - EXPIRED
