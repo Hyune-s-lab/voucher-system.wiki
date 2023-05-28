@@ -18,7 +18,7 @@
 - 상품권 발행시 계약정보를 검증합니다.
 - 발행된 상품권은 상품권종과 1:1 관계를 가집니다.
 
-### details
+## details
 
 - [x] store:core-db module 추가
 - [x] api:admin-api module 추가
