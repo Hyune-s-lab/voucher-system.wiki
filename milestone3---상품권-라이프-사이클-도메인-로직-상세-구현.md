@@ -28,3 +28,7 @@
     - [ ] core-api 구현
 - [ ] 만료 - EXPIRED
     - [ ] domain-core 구현
+
+## self review
+
+- [API 설계 및 상태 네이밍 참고](https://api-examples.voucherify.io/#1a3079b0-c7f5-449c-b61b-12a46a181804)
