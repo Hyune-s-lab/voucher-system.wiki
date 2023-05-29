@@ -31,4 +31,4 @@
 
 ## self review
 
-- [API 설계 및 상태 네이밍 참고](https://api-examples.voucherify.io/#1a3079b0-c7f5-449c-b61b-12a46a181804)
+- [API 설계 및 상태 네이밍 레퍼런스](https://api-examples.voucherify.io/#1a3079b0-c7f5-449c-b61b-12a46a181804)
