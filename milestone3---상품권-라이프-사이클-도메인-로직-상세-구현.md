@@ -14,20 +14,12 @@
 
 ## details
 
-- [ ] 발행 - ISSUED
-    - [ ] domain-core 구현
-    - [ ] core-api 구현
-- [ ] 사용가능 - USABLE
-    - [ ] domain-core 구현
-    - [ ] core-api 구현
-- [ ] 사용불가 - UNUSABLE
-    - [ ] domain-core 구현
-    - [ ] core-api 구현
-- [ ] 사용완료 - USED
-    - [ ] domain-core 구현
-    - [ ] core-api 구현
-- [ ] 만료 - EXPIRED
-    - [ ] domain-core 구현
+- [ ] domain-core 구현
+    - [x] 발행 - ISSUED
+    - [ ] 사용가능 - USABLE
+    - [ ] 사용불가 - UNUSABLE
+    - [ ] 사용완료 - USED
+    - [ ] 만료 - EXPIRED
 
 ## self review
 
