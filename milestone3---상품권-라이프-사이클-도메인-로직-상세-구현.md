@@ -14,13 +14,15 @@
 
 ## details
 
-- [ ] domain-core 구현
+- [x] domain-core 구현
     - [x] 발행 - ISSUED
-    - [ ] 사용가능 - USABLE
-    - [ ] 사용불가 - UNUSABLE
-    - [ ] 사용완료 - USED
-    - [ ] 만료 - EXPIRED
+    - [x] 사용가능 - USABLE
+    - [x] 사용불가 - UNUSABLE
+    - [x] 사용완료 - USED
+    - [x] 만료 - EXPIRED
+- [x] business exception 구현
 
 ## self review
 
 - [API 설계 및 상태 네이밍 레퍼런스](https://api-examples.voucherify.io/#1a3079b0-c7f5-449c-b61b-12a46a181804)
+- 상품권 라이프 사이클을 도메인 모듈에서 구현하고, 예외처리를 했습니다.
